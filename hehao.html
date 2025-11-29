@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>小华华求和好😣</title>
+    <style>
+        body { background: linear-gradient(135deg, #ffc1e9, #f0e6ff); min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0; font-family: "Arial", sans-serif; }
+        .box { background: white; padding: 50px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; }
+        h1 { color: #ff6b9d; font-size: 36px; margin-bottom: 20px; }
+        p { color: #333; font-size: 18px; line-height: 1.8; margin-bottom: 30px; }
+        .btn { padding: 15px 40px; border: none; border-radius: 50px; font-size: 18px; cursor: pointer; margin: 0 10px; }
+        .yes { background: #ff6b9d; color: white; }
+        .no { background: #ccc; color: white; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <div class="box" id="main">
+        <h1>😣闹脾气几天了，你也冷落我几天了，咱们和好行不行~</h1>
+        <p>不该[生你的气，故意不理你，回消息还只发好好好，也不主动找你]，让你难过了～<br>我尽量去改，多体谅你，给你充足的休息时间<br>我们不冷战了，好不好？</p >
+        <button class="btn yes" onclick="showSuccess()">原谅你啦</button>
+        <button class="btn no" onclick="noAllow()">再考虑考虑</button>
+    </div>
+
+    <div class="box hidden" id="success">
+        <h1>🎉 尧尧华华和好啦~</h1>
+        <p>尧尧最爱华华了，华华也最爱尧尧了，下周末约你吃饭看电影❤️</p >
+    </div>
+
+    <script>
+        // 点击“再考虑”会一直弹窗，增加趣味
+        function noAllow() {
+            alert("我就是这么狗，不准不原谅，给你准备奶茶小蛋糕，赏个脸呗尧哥😙");
+        }
+        // 点击“原谅”显示成功页面
+        function showSuccess() {
+            document.getElementById("main").classList.add("hidden");
+            document.getElementById("success").classList.remove("hidden");
+        }
+    </script>
+</body>
+</html>
